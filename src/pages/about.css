@@ -1,0 +1,148 @@
+.abc{
+    /* background: #81cdf0; */
+}
+/* Banner Section */
+.banner {
+  text-align: center;
+  background: linear-gradient(135deg, #f6c5e0, #2f80ed);
+  
+  padding: 60px 20px;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 1200px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  margin-top: 40px;
+}
+
+.banner h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+  margin-top: -20px;
+  font-weight: bold;
+  color: rgb(18, 3, 3);
+}
+
+.banner p {
+  font-size: 20px;
+  line-height: 0.5;
+  max-width: 900px;
+  margin: 0 auto;
+  color: rgb(229, 11, 11);
+}
+
+/* Content Section */
+.content {
+  margin: 50px auto;
+  padding: 0 20px;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Generic Box Style */
+.boxstory,.boxvalues {
+  background: linear-gradient(135deg, #d361d3, #9fc23f);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.boxvalues{
+    margin-top: -30px;
+}
+.box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.box h3 {
+  font-size: 22px;
+  color: #2f80ed;
+  margin-bottom: 15px;
+  border-left: 5px solid #56ccf2;
+  padding-left: 10px;
+}
+
+/* Story Section */
+.story ul {
+  list-style-type: "✨ ";
+  padding-left: 20px;
+}
+
+.story li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Vision + Mission Row */
+.row {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  margin: 40px auto;
+  max-width: 1000px;
+  padding: 20px;
+  flex-wrap: wrap; /* makes it responsive */
+}
+
+.boxvision,
+.boxmission {
+  flex: 1;
+  min-width: 300px;
+  padding: 15px;
+  border-radius: 15px;
+background: linear-gradient(135deg, #cbdc4f, #479dc5);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-top: -30px;
+}
+
+.boxvision:hover,
+.boxmission:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.boxvision h3,
+.boxmission h3 {
+  font-size: 22px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.boxvision p,
+.boxmission p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+  text-align: center;
+}
+
+/* Values Section */
+.values ul {
+  list-style-type: "✔️ ";
+  padding-left: 20px;
+}
+
+.values li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .banner h2 {
+    font-size: 22px;
+  }
+  .banner p {
+    font-size: 16px;
+  }
+  .row {
+    flex-direction: column;
+  }
+}

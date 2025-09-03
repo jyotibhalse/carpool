@@ -1,0 +1,222 @@
+/* Whole page layout */
+.ride-page {
+  display: flex;
+  height: 100vh;
+  /* background: #dcd1d1; */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Sidebar (filters) */
+.filters {
+  width: 300px;
+  padding: 20px;
+  background: #fff;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+.filter-block1 input{
+    width:200px;
+    background: #dcd1d1;
+  border: 1px solid #575050;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+/* Each filter block */
+.filter-block {
+  background: #dcd1d1;
+  border: 1px solid #575050;
+  border-radius: 10px;
+  padding: 15px;
+  
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.filter-block h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #222;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 6px;
+}
+
+.filter-block label {
+  display: block;
+  margin: 8px 0 4px;
+  font-weight: 500;
+  font-size: 14px;
+  color: #444;
+}
+
+.filter-block input[type="text"],
+.filter-block select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Checkbox & Radio groups */
+.checkbox-group label,
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+  cursor: pointer;
+  font-size: 14px;
+  color: #444;
+}
+
+.checkbox-group input,
+.radio-group input {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+/* Right side - rides listing */
+.rides {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.ride-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.ride-info {
+  flex: 2;
+}
+
+.ride-info p {
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+.ride-info small {
+  display: block;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+/* Driver section */
+.ride-driver {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+
+
+.ride-driver span {
+  font-size: 12px;
+  color: #555;
+}
+
+/* Price */
+.ride-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #28a745;
+  flex: 0.5;
+  text-align: right;
+}
+
+/* Scrollbar Styling */
+.filters::-webkit-scrollbar,
+.rides::-webkit-scrollbar {
+  width: 6px;
+}
+.filters::-webkit-scrollbar-thumb,
+.rides::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+/* Sort By Section */
+.sort-section {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.sort-section h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #333;
+  font-weight: 600;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #444;
+  cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+  accent-color: #0077ff; /* Modern browsers */
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.clear-btn {
+  margin-top: 14px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4558ea;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.clear-btn:hover {
+  background-color: #200a9e;
+}
+button[type="button"] {
+  background: rgb(188, 61, 223);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+button[type="button"]:hover {
+  background: rgb(131, 79, 236);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}

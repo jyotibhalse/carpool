@@ -1,0 +1,24 @@
+/* Remember Me + Forgot Password */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0 15px 0;
+  font-size: 0.9rem;
+}
+
+.form-options .forgot-link {
+  color: #fc4a1a;
+  text-decoration: none;
+}
+
+.form-options .forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* Error message */
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
